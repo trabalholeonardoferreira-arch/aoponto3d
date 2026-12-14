@@ -1,0 +1,4 @@
+AO PONTO — Vitrine digital
+Abra index.html no navegador. Não precisa instalar nada.
+Para publicar no GitHub Pages, envie todos os arquivos desta pasta para o repositório e habilite Pages na branch principal.
+Edite produtos.js para configurar o WhatsApp (55 + DDD + número), links oficiais das lojas e produtos. Cada produto aceita nome, categoria, descricao, preco (número ou null), imagem (ex.: assets/polvo.jpg), icone, shopee e mercadoLivre. Os quatro cartões iniciais são linhas ilustrativas, não anúncios de produtos reais. Substitua-os pelos produtos reais. Não há carrinho, banco de dados ou checkout. Os links vazios exibem aviso de indisponibilidade. Instagram configurado conforme informado. Não publicado ainda.
